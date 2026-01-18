@@ -1,0 +1,181 @@
+:root {
+  --dark: #0B0E11;
+  --DarkGunmetal:#1C1F26;
+  --gold: #C9A227;
+  --white: #EDEDED;
+  --gray: #9CA3AF;
+  --light-bg: #F4F4F4;
+   --bg-hover: #B8961E;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: var(--bg-hover);
+}
+.fixed-bg-image{
+    height: 350px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.shadow {
+    box-shadow: 7px 7px 10px 3px rgba(0, 0, 0, 0.4) !important;
+}
+.transition-1 , .btn ,.overlay::before ,.overlay::after{
+    transition: all 1s !important;
+}
+.background-dark{
+    background-color: var(--dark);
+}
+.background-light{
+    background-color: var(--light-bg);
+}
+.background-DarkGunmetal{
+    background-color: var(--DarkGunmetal);
+}
+
+.text-light{
+    color: var(--white);
+}
+.text-gray{
+    color: var(--gray);
+}
+.text-gold{
+    color: var(--gold);
+}
+
+.nav-link:focus , .text-hover:hover{
+    color: var(--gold) !important;
+}
+
+.nav-link:focus{
+    outline: 1px solid var(--gold) !important;
+    border-radius: 5px !important;
+}
+
+.text-dark{
+    color: var(--dark);
+}
+.btn:hover{
+    background-color: var(--bg-hover);
+    color: var(--dark) !important;
+}
+.btn:focus{
+    box-shadow: 0 0 0 3px rgba(217, 164, 6, .5);
+}
+.btn-fill{
+    background-color: var(--gold);
+}
+
+.btn-outline{
+    outline:1px solid var(--gold) !important;
+    border-radius: 5px !important;
+}
+.carousel-caption{
+    background-color: #1c1f2666;
+}
+.icons{
+      z-index: 200;
+      top: 30%;
+}
+.icons i{
+    color: var(--gold);
+}
+.icons i:hover{
+    color: var(--bg-hover);
+}
+.accordion-button{
+    background-color: var(--light-bg);
+}
+.accordion-button:focus {
+     background-color: var(--light-bg);
+   box-shadow : 0 0 0 0.25rem transparent;
+   color: var(--dark);
+}
+.accordion-button:not(.collapsed)::after {
+    background-image: var(--bs-accordion-btn-icon);
+    transform: var(--bs-accordion-btn-icon-transform);
+}
+.imgsection1{
+   background-image: url(../images/bgimage1.jpg);
+}
+.overlay::before ,.overlay::after{
+ background-color: rgba(28, 31, 38, 0.155);
+  
+}
+.overlay::before ,.overlay::after{
+    content: "";
+    position: absolute;
+    border-radius: 6px;
+    height: 0;
+    width: 0;
+} 
+.overlay::before{
+    top: 0;
+    left: 0;
+}
+.overlay::after{
+    bottom: 0;
+    right: 0;
+}
+
+.overlay:hover::before ,.overlay:hover::after{
+    width: 100%;
+    height: 100%;
+}
+.overlay:hover button{
+    z-index: 2;
+}
+
+.imgsection2{
+   background-image: url(../images/bgimage2.jpg);
+}
+.thanks-overlay{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(28, 31, 38, 0.39);
+}
+.thanks-overlay img{
+    width: 70px;
+    height: 90px;
+}
+.thanks-overlay h5{
+    font-size: 15px;
+}
+.thanks-card{
+    height: 275px;
+}
+
+.thanks-card:hover{
+    transform: scale(0.9);
+}
+
+
+.news-card:hover img,.subscribe-card:hover{
+    scale: 1.1;
+}
+
+@media (max-width: 576px) { 
+    .news-card a{
+        font-size: 12px;
+    }
+ }
+
+ @media (min-width: 1200px) { 
+   .news-card img{
+       height: 300px;
+    }
+ }
+
+ @media (max-width: 1200px) { 
+     .news-card img{
+       height: 100%;
+    }
+ }

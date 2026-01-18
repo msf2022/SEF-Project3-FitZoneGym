@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitZone Gym</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/all.css">
+</head>
+<body>
+    <!-- header -->
+   <header>
+        <nav class="navbar navbar-expand-lg navbar-light px-3 fixed-top navbar-dark background-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand border-end border-2 px-3 border-white" href="#">
+                    <img src="images/logo.png" style="width: 140px; height: 50px;" alt="logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                    <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link text-light" href="#">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Programs
+                    </a>
+                    <ul class="dropdown-menu background-DarkGunmetal" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item text-light text-hover" href="#">WEIGHT LOSS</a></li>
+                        <li><a class="dropdown-item text-light text-hover" href="#">MUSCLE GAIN</a></li>
+                        <li><hr class="dropdown-divider" style="border-top: 1px solid white;"></li>
+                        <li><a class="dropdown-item text-light text-hover" href="#">CARDIO TRAINING</a></li>
+                        <li><a class="dropdown-item text-light text-hover" href="#">FUNCTIONAL TRAINING</a></li>
+                        <li><a class="dropdown-item text-light text-hover" href="#">PERSONAL TRAINING</a></li>
+                        <li><a class="dropdown-item text-light text-hover" href="#">MORE...</a></li>
+                    </ul>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link text-light" href="#" tabindex="-1" aria-disabled="true">Contact</a>
+                    </li>
+                    </ul>
+                    <form class="d-flex">
+                        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                        <button class="btn btn-fill text-dark me-2" type="submit">Search</button>
+                        <button class="btn btn-outline text-light" type="button" data-bs-toggle="modal" data-bs-target="#loginModal">LogIn</button>
+                    </form>
+                    
+                </div>
+            </div>
+        </nav>
+         <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="loginModalLabel">Log In</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3">
+                        <label for="email" class="form-label fw-bold">Email</label>
+                        <input type="text" class="form-control" id="email" placeholder="Enter Your Email">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label fw-bold">Password</label>
+                        <input type="password" class="form-control" id="password" placeholder="Enter Your Password">
+                    </div>
+                    <input type="checkbox" name="remember" id="remember"> <span class="fw-bold">Remember Me</span>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-fill fs-4 fw-bold w-100" data-bs-dismiss="modal">Log In</button>
+                </div>
+                </div>
+            </div>
+        </div>
+   </header>
+
+   <!-- main section -->
+   <main>
+        <div id="carouselExampleCaptions" class="carousel slide"  data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="height: 100vh;">
+                    <img src="images/slide1.jpg" class="d-block w-100 h-100"  alt="...">
+                    <div class="carousel-caption mb-4 border border-1 rounded d-block">
+                        <h5>TRAIN HARD</h5>
+                        <p>Push your limits and build the body you deserve</p>
+                        <button class="btn btn-outline text-light">JOIN NOW</button>
+                    </div>
+                </div>
+                <div class="carousel-item" style="height: 100vh;">
+                    <img src="images/slide2.jpg" class="d-block w-100 h-100" alt="...">
+                    <div class="carousel-caption mb-4 border border-1 rounded d-block">
+                        <h5>STAY FIT & HEALTHY</h5>
+                        <p>Modern equipment and expert trainers to guide you</p>
+                        <button class="btn btn-outline text-light">GET STARTED</button>
+                    </div>
+                </div>
+                <div class="carousel-item" style="height: 100vh;">
+                    <img src="images/slide3.jpg" class="d-block w-100 h-100" alt="...">
+                    <div class="carousel-caption mb-4 border border-1 rounded d-block">
+                        <h5>BUILD YOUR STRENGTH</h5>
+                        <p>Professional training programs for all fitness levels</p>
+                        <button class="btn btn-outline text-light">VIEW PROGRAMS</button>
+                    </div>
+                </div>
+                <div class="carousel-item" style="height: 100vh;">
+                    <img src="images/slide4.jpg" class="d-block w-100 h-100" alt="...">
+                    <div class="carousel-caption mb-4 border border-1 rounded d-block">
+                        <h5>TRANSFORM YOUR BODY</h5>
+                        <p>Start your fitness journey today with expert guidance</p>
+                        <button class="btn btn-outline text-light">START TODAY</button>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+        <div class="icons d-flex flex-column position-fixed end-0">
+            <a href="#"><i class="fa-brands fa-square-facebook mb-3 fs-2 transition-1"></i></a>
+            <a href="#"><i class="fa-brands fa-square-twitter mb-3 fs-2 transition-1"></i></a>
+            <a href="#"><i class="fa-brands fa-square-whatsapp mb-3 fs-2 transition-1"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram mb-3 fs-2 transition-1"></i></a>
+            <a href="#"><i class="fa-brands fa-square-linkedin mb-3 fs-2 transition-1"></i></a>
+        </div>
+   </main>
+
+   <!-- welcome section -->
+   <section>
+        <div class="container-fluid mt-5 background-light p-3 text-center">
+            <h2 class="fw-bold fst-italic">WELCOME TO FITZONE GYM</h2>
+            <p class="my-4 fs-5 px-5">FitZone Gym is a modern fitness center designed to help you achieve your fitness goals. We offer professional training programs, modern equipment, and expert coachesto support you on your journey to a stronger and healthier body.</p>
+            <button class="btn btn-fill">LEARN MORE</button>
+        </div>
+   </section>
+
+    <!-- our popular programs -->
+   <section>
+        <div class="container-fluid mt-5 background-light py-5">
+            <h2 class="fw-bold text-center fst-italic">Our Most Popular Programs</h2>
+            <div class="accordion mt-5" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingOne">
+                    <button class="accordion-button collapsed border-bottom border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                        Weight Loss Program
+                    </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+                        <div class="accordion-body text-capitalize">
+                           This program is designed for individuals who want to lose weight in a healthy and effective way. It focuses on cardio exercises, functional training, and balanced workout routines combined with lifestyle guidance to help burn fat, increase energy levels, and improve overall fitness.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingTwo">
+                    <button class="accordion-button collapsed border-bottom border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                        Muscle Building Program
+                    </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+                    <div class="accordion-body text-capitalize">
+                       Our muscle building program is tailored for those looking to increase muscle mass and strength. It includes structured strength training routines, progressive overload techniques, and proper recovery strategies using modern gym equipment and professional coaching support.
+                    </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingThree">
+                    <button class="accordion-button collapsed border-bottom border-secondary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                        Cardio & Fitness Program
+                    </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+                    <div class="accordion-body text-capitalize">
+                        This program aims to enhance cardiovascular endurance and overall physical fitness. It combines high-intensity cardio sessions, endurance training, and full-body workouts that help improve heart health, stamina, and long-term athletic performance.
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+   </section>
+
+   <!-- fitness assistant -->
+    <section>
+        <div class="container-fluid mt-5 background-light py-5">
+             <h2 class="text-center fw-bold fst-italic">Fitness Assistant</h2>
+            <div class="px-3 mt-2">
+                <h3 class="mt-5">Weight Loss Advice</h3>
+                <button style="width: 270px;" class="btn btn-fill mb-4 fw-bold" data-bs-toggle="modal" data-bs-target="#WeightLossAdviceModal">GET ADVICE</button>
+                <div class="modal fade" id="WeightLossAdviceModal" tabindex="-1" aria-labelledby="WeightLossAdviceModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="WeightLossAdviceModalLabel">Weight Loss Advice</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                Focus on cardio workouts 4 times a week combined with a balanced diet.
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-fill w-100" data-bs-dismiss="modal">OK</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <textarea class="form-control" rows="3" placeholder="Enter your weight, height, and goal"></textarea>
+            </div>
+            <hr>
+            <div class="px-3 mt-2">
+                <h3 class="mt-5">Muscle Building Plan</h3>
+                <button style="width: 270px;"  class="btn btn-fill mb-4 fw-bold" data-bs-toggle="modal" data-bs-target="#MuscleBuildingPlanModal">GENERATE PLAN</button>
+                <div class="modal fade" id="MuscleBuildingPlanModal" tabindex="-1" aria-labelledby="MuscleBuildingPlanModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="MuscleBuildingPlanModalLabel">Muscle Building Plan</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                A 5-day strength training plan focusing on chest, back, legs, and arms.
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-fill w-100" data-bs-dismiss="modal">OK</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <textarea class="form-control" rows="3" placeholder="Enter how many days you can train per week"></textarea>
+            </div>
+            <hr>
+            <div class="px-3 mt-2">
+                <h3 class="mt-5">Body Fitness Tips</h3>
+                <button style="width: 270px;"  class="btn btn-fill mb-4 fw-bold" data-bs-toggle="modal" data-bs-target="#FitnessTipsModal">GET TIPS</button>
+                <div class="modal fade" id="FitnessTipsModal" tabindex="-1" aria-labelledby="FitnessTipsModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="FitnessTipsModalLabel">Body Fitness Tips</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                            </div>
+                            <div class="modal-body">
+                                Always warm up before training to reduce the risk of injury.
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-fill w-100" data-bs-dismiss="modal">OK</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <textarea class="form-control" rows="3" placeholder="Ask any fitness-related question"></textarea>
+            </div>
+        </div>
+    </section>
+
+    <!-- imagesection1 -->
+    <section>
+        <div class="imgsection1 container-fluid fixed-bg-image my-5 py-5">
+
+        </div>
+    </section>
+
+    <!-- Popular Training Programs -->
+     <section>
+        <div class="container mt-5 py-5">
+            <h2 class="my-4 text-center fw-bold fst-italic">Our Popular Fitness Programs</h2>
+            <div class="row g-4 justify-content-center mt-4">
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card1.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Weight Loss Training</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">Fat-burning workouts designed to help you lose weight effectively</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 1 -->
+
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card2.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Muscle Building</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">Strength-focused programs to build muscle and increase power</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 2 -->
+
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card3.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Cardio Fitness</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">High-energy cardio sessions to improve heart health</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 3 -->
+
+                <div class=" col-10 col-md-6  col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card4.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Functional Training</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">Movement-based workouts to improve balance and flexibility</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 4 -->
+
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card5.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Personal Training</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">One-on-one coaching tailored to your fitness goals</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 5 -->
+
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card6.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">HIIT Workouts</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">High-intensity training for maximum results in less time</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 6 -->
+
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card7.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Strength & Conditioning</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">Programs focused on strength, speed, and overall performance</p>
+                        </div><!-- / card-body-->
+                    </div><!-- / card-->
+                </div><!-- /col 7 -->
+
+                <div class=" col-10 col-md-6 col-lg-4">
+                     <div class="card p-2 shadow overlay">
+                        <img src="images/card8.jpg" style="height: 250px;" class="card-img-top" alt="card1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title fw-bold fs-5 text-muted fst-italic">Fitness for Beginners</h5>
+                            <button class="btn btn-fill my-2 d-flex align-self-end">View Program</button>
+                            <p class="card-text">Easy and safe workouts designed for beginners</p>
+                        </div>
+                    </div>
+                </div><!-- /col 8 -->
+            </div><!-- / row-->
+        </div><!-- / container-->
+     </section>
+
+      <!-- imagesection2 -->
+    <section>
+        <div class="imgsection2 container-fluid fixed-bg-image my-5 py-5">
+
+        </div>
+    </section>
+
+    <!-- thanks section -->
+     <section>
+        <div class="container w-75 mt-5 py-5">
+            <h2 class="my-4 text-center fw-bold fst-italic">..Thanks For..</h2>
+            <div class="row g-5 mt-4 justify-content-center">
+                <div class="col-12 col-md-6 col-lg-4" >
+                   <div class=" position-relative rounded-4 me-4 border border-dark thanks-card  transition-1">
+                        <img src="images/thanks1.jpg" class="w-100 h-100 rounded-4" alt="">
+                        <div class="position-absolute ps-4 pt-2 rounded-4 w-100 h-100 top-0 start-0 thanks-overlay">
+                            <h5 class="text-light fst-italic">All Thanks And Appreciation</h5>
+                            <p class="text-light">🕒 June 22, 2025</p>
+                            <img src="images/thanks1.jpg" class="mt-5 border border-2 border-white rounded-pill" alt="">
+                            <p class="text-light fw-bold mb-0">Eng.Salem Mohamed</p>
+                            <p class="text-light fst-italic">Director Of UI/UX</p>
+                        </div>
+                   </div>
+                </div>
+
+                 <div class="col-12 col-md-6 col-lg-4" >
+                   <div class=" position-relative rounded-4 me-4 thanks-card transition-1">
+                        <img src="images/thanks2.jpg" class="w-100 h-100 rounded-4" alt="">
+                        <div class="position-absolute ps-4 pt-2 rounded-4 w-100 h-100 top-0 start-0 thanks-overlay">
+                            <h5 class="text-light fst-italic">All Thanks And Appreciation</h5>
+                            <p class="text-light">🕒 June 22, 2025</p>
+                            <img src="images/thanks2.jpg" class="mt-5 border border-2 border-white rounded-pill" alt="">
+                            <p class="text-light fw-bold mb-0">Eng. Mohamed Ilady</p>
+                            <p class="text-light fst-italic">Content Creator</p>
+                        </div>
+                   </div>
+                </div>
+
+                 <div class="col-12 col-md-6 col-lg-4" >
+                   <div class=" position-relative rounded-4 me-4 thanks-card transition-1">
+                        <img src="images/thanks3.jpg" class="w-100 h-100 rounded-4" alt="">
+                        <div class="position-absolute ps-4 pt-2 rounded-4 w-100 h-100 top-0 start-0 thanks-overlay">
+                            <h5 class="text-light fst-italic">All Thanks And Appreciation</h5>
+                            <p class="text-light">🕒 June 22, 2025</p>
+                            <img src="images/thanks3.jpg" class="mt-5 border border-2 border-white rounded-pill" alt="">
+                            <p class="text-light fw-bold mb-0">Eng. Amgad Fathy</p>
+                            <p class="text-light fst-italic">Web Developer</p>
+                        </div>
+                   </div>
+                </div>
+
+            </div>
+        </div>
+     </section>
+
+     <!-- news section -->
+    <section>
+        <div class="container mt-5 pt-5">
+            <h2 class="my-4 text-center fw-bold fst-italic">Fitness Updates</h2>
+            <div class="container-fluid mt-5">
+                <div class="card mb-5 shadow news-card overflow-hidden">
+                    <div class="row g-0 h-auto">
+                        <div class="col-md-5 order-md-2 position-relative overflow-hidden" >
+                            <img src="images/news1.jpg" class="img-fluid w-100 rounded  transition-1" alt="...">
+                            
+                            <div class="d-md-block d-none" style="height: 100%; width: 100%; z-index: 5; position: absolute; top: 0%; clip-path: polygon(0 0, 7% 0, 36% 101%, -5% 100%); background-color: white;"></div>
+                        </div><!-- /first col -->
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold fst-italic">How To Stay Motivated In The Gym</h5>
+                                <p class="card-text"><small class="text-muted border-bottom border-4 border-warning pb-2">Mon. May 25th 2025</small></p>
+                                <p class="card-text mt-4">Staying motivated is one of the biggest challenges in any fitness journey. In this article, we share practical tips to help you stay consistent, set realistic goals, and enjoy your workouts. Whether you are just starting out or returning after a break, these strategies will help you build long-term habits and keep pushing forward with confidence</p>
+                                
+                                <div class="mt-4">
+                                    <a href="#" class="btn btn-fill mb-1">
+                                        <i class="fa-solid fa-eye"></i> PREVIEW
+                                    </a>
+                                    <a href="#" class="btn btn-fill mb-1">
+                                        <i class="fa-regular fa-clock"></i> 5 MINS
+                                    </a>
+                                    <a href="#" class="btn btn-fill mb-1">
+                                        <i class="fa-solid fa-book-open"></i> Read More
+                                    </a>
+                                </div>
+                            </div><!-- /card-body -->
+                        </div><!-- /second col -->
+                    </div><!-- / row-->
+                </div><!-- /card -->
+
+                 <div class="card mb-5 shadow news-card overflow-hidden">
+                    <div class="row g-0 h-auto">
+                        <div class="col-md-5 position-relative overflow-hidden" >
+                            <img src="images/news2.jpg" class="img-fluid w-100 rounded transition-1" alt="...">
+                            
+                            <div class="d-md-block d-none" style="height: 100%; width: 100%; z-index: 5; position: absolute; top: 0%; clip-path: polygon(90% 0, 100% 0, 105% 100%, 64% 100%); background-color: white;"></div>
+                        </div><!-- /first col -->
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold fst-italic">Benefits Of Personal Training</h5>
+                                <p class="card-text"><small class="text-muted border-bottom border-4 border-warning pb-2">Wed. Jun 2nd 2025</small></p>
+                                <p class="card-text mt-4">Personal training offers customized workout plans designed specifically for your body type and fitness goals. Working with a professional trainer helps you avoid injuries, improve technique, and stay accountable. This approach ensures faster progress and a safer, more effective training experience.</p>
+                                
+                                <div class="mt-5">
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-solid fa-eye"></i> PREVIEW
+                                    </a>
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-regular fa-clock"></i> 5 MINS
+                                    </a>
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-solid fa-book-open"></i> Read More
+                                    </a>
+                                </div>
+                            </div><!-- /card-body -->
+                        </div><!-- /second col -->
+                    </div><!-- / row-->
+                </div><!-- /card -->
+
+                 <div class="card mb-5 shadow news-card overflow-hidden">
+                    <div class="row g-0 h-auto">
+                        <div class="col-md-5 order-md-2 position-relative overflow-hidden" >
+                            <img src="images/news3.jpg" class="img-fluid w-100 rounded transition-1"  alt="...">
+                            
+                            <div class="d-md-block d-none" style="height: 100%; width: 100%; z-index: 5; position: absolute; top: 0%; clip-path: polygon(0 0, 7% 0, 36% 101%, -5% 100%); background-color: white;"></div>
+                        </div><!-- /first col -->
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold fst-italic">Healthy Lifestyle & Fitness Tips</h5>
+                                <p class="card-text"><small class="text-muted border-bottom border-4 border-warning pb-2">Sun. Jun 10th 2025</small></p>
+                                <p class="card-text mt-4">A healthy lifestyle goes beyond exercise. In this article, we explore how nutrition, sleep, hydration, and daily habits directly affect your fitness performance. Small changes in your routine can lead to significant improvements in energy levels, recovery, and overall well-being.</p>
+                                
+                                <div class="mt-5">
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-solid fa-eye"></i> PREVIEW
+                                    </a>
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-regular fa-clock"></i> 5 MINS
+                                    </a>
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-solid fa-book-open"></i> Read More
+                                    </a>
+                                </div>
+                            </div><!-- /card-body -->
+                        </div><!-- /second col -->
+                    </div><!-- / row-->
+                </div><!-- /card -->
+
+                 <div class="card mb-5 shadow news-card overflow-hidden">
+                    <div class="row g-0 h-auto">
+                        <div class="col-md-5 position-relative overflow-hidden" >
+                            <img src="images/news4.jpg" class="img-fluid w-100 rounded transition-1" alt="...">
+                            
+                            <div class="d-md-block d-none" style="height: 100%; width: 100%; z-index: 5; position: absolute; top: 0%; clip-path: polygon(90% 0, 100% 0, 105% 100%, 64% 100%); background-color: white;"></div>
+                        </div><!-- /first col -->
+                        <div class="col-md-7">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold fst-italic">Strength Training For Beginners</h5>
+                                <p class="card-text"><small class="text-muted border-bottom border-4 border-warning pb-2">Thu. Jun 18th 2025</small></p>
+                                <p class="card-text mt-4">Strength training is an essential part of building a strong and healthy body. This guide introduces beginners to basic strength exercises, proper form, and safe training techniques. Learn how to start gradually, build confidence, and create a solid foundation for long-term progress.</p>
+                                
+                                <div class="mt-5">
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-solid fa-eye"></i> PREVIEW
+                                    </a>
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-regular fa-clock"></i> 5 MINS
+                                    </a>
+                                    <a href="#" class="btn btn-fill">
+                                        <i class="fa-solid fa-book-open"></i> Read More
+                                    </a>
+                                </div>
+                            </div><!-- /card-body -->
+                        </div><!-- /second col -->
+                    </div><!-- / row-->
+                </div><!-- /card -->
+
+
+            </div><!-- /container-fluid --> 
+        </div> <!-- /container -->  
+    </section>
+
+    <!-- subscribe section -->
+     <section>
+        <div class="container mt-5 p-5">
+            <div class="row g-5 justify-content-center mt-4 px-5">
+                <div class=" col-12 col-sm-6 col-md-4 col-lg-3">
+                     <div class="card shadow subscribe-card transition-1 border border-secondary">
+                        <div class="card-body d-flex flex-column text-center">
+                            <h5 class="card-title fw-bold fs-6 text-muted fst-italic">Subscribe Now</h5>
+                            <img src="images/whatsapp.jpg" style="height: 70px; width: 70px;" class="img-fluid mx-auto d-block" alt="whatsapp">
+                            <a href="#" class="fs-5">Go To Link</a>
+                        </div>
+                    </div><!-- / card-->
+                </div><!-- /first col -->
+
+                 <div class=" col-12 col-sm-6 col-md-4 col-lg-3">
+                     <div class="card shadow subscribe-card transition-1 border border-secondary">
+                        <div class="card-body d-flex flex-column text-center">
+                            <h5 class="card-title fw-bold fs-6 text-muted fst-italic">Subscribe Now</h5>
+                            <img src="images/instgram.jpg" style="height: 70px; width: 70px;" class="img-fluid mx-auto d-block" alt="whatsapp">
+                            <a href="#" class="fs-5">Go To Link</a>
+                        </div>
+                    </div><!-- / card-->
+                </div><!-- /second col -->
+
+                 <div class=" col-12 col-sm-6 col-md-4 col-lg-3">
+                     <div class="card shadow subscribe-card transition-1 border border-secondary">
+                        <div class="card-body d-flex flex-column text-center">
+                            <h5 class="card-title fw-bold fs-6 text-muted fst-italic">Subscribe Now</h5>
+                            <img src="images/linkedin.jpg" style="height: 70px; width: 70px;" class="img-fluid mx-auto d-block" alt="whatsapp">
+                            <a href="#" class="fs-5">Go To Link</a>
+                        </div>
+                    </div><!-- / card-->
+                </div><!-- /third col -->
+
+                 <div class=" col-12 col-sm-6 col-md-4 col-lg-3">
+                     <div class="card shadow subscribe-card transition-1 border border-secondary">
+                        <div class="card-body d-flex flex-column text-center">
+                            <h5 class="card-title fw-bold fs-6 text-muted fst-italic">Subscribe Now</h5>
+                            <img src="images/twiter.jpg" style="height: 70px; width: 70px;" class="img-fluid mx-auto d-block" alt="whatsapp">
+                            <a href="#" class="fs-5">Go To Link</a>
+                        </div>
+                    </div><!-- / card-->
+                </div><!-- /fourth col -->
+               
+            </div><!-- / row-->
+        </div><!-- / container-->
+     </section>
+
+   <!-- footer -->
+     <footer>
+        <div class="container-fluid background-dark py-3">
+            <div class="container">
+                <br>
+                <hr class="text-gold">
+                <div class="row g-0 justify-content-center">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="images/logo.png" style="width: 120px; height: 50px;" alt="">
+                        <h5 class="mb-3 fw-bold fst-italic text-light fs-4">FitZone Gym</h5>
+                        <hr class="text-gold d-none d-md-block">
+                        <p class="mb-1 text-gray">Tel: 010-000-0000</p>
+                        <p class="mb-1 text-gray">Address: Cairo, Egypt</p>
+                        <p class="text-gray">Email: info@fitzonegym.com</p>
+                    </div><!-- / first footer col-->
+                    <hr class="text-gold d-block d-md-none">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="images/logo.png" style="width: 120px; height: 50px;" alt="">
+                        <h5 class="mb-3 fw-bold fst-italic text-light fs-4">Quick Links</h5>
+                        <hr class="text-gold d-none d-md-block">
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><a class="text-gray" href="#">About Us</a></li>
+                            <li class="mb-2"><a class="text-gray" href="#">Training Programs</a></li>
+                            <li><a class="text-gray" href="#">Contact Us</a></li>
+                        </ul>
+                    </div><!-- / second footer col -->
+                    <hr class="text-gold d-block d-md-none">
+                    <div class="col-12 col-md-4 text-center">
+                        <img src="images/logo.png" style="width: 120px; height: 50px;" alt="">
+                        <h5 class="mb-3 fw-bold fst-italic text-light fs-4">Our Vision</h5>
+                        <hr class="text-gold d-none d-md-block">
+                         <p class="mb-2 text-gray">Professional Training For Everyone</p>
+                        <p class="mb-2 text-gray">Build A Stronger Body</p>
+                        <p class="text-gray">Achieve Your Fitness Goals</p>
+                    </div><!-- / third footer col-->
+                </div><!-- / row-->
+               
+                <hr class="text-gold">
+
+                <!-- Bottom Footer -->
+                <div class="text-center">
+                    <p class="mb-0 text-light fw-bold fs-5">
+                        © 2025 FitZone Gym. All Rights Reserved.  
+                        Designed By Eng / Mostafa
+                    </p>
+                </div>
+            </div><!-- /container -->
+        </div><!-- /container-fluid -->
+    </footer>
+
+    
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
